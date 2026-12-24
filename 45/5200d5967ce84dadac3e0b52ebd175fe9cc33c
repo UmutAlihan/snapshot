@@ -1,0 +1,27 @@
+charts/snapshot/README.md
+  s_60d2023f06e0a0::t_05578aad74ad68 13
+README.md
+  s_60d2023f06e0a0::t_a1d72c523585fd 103
+docs/get-started/installation.md
+  s_60d2023f06e0a0::t_8fa9c2fd8f3a03 62-63
+docs/reference/helm-values.md
+  s_60d2023f06e0a0::t_9e32c52fb7c9f6 69-73
+docs/operate/configure-storage.md
+  s_60d2023f06e0a0::t_126b549471dee1 46-69,92-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "455200d5967ce84dadac3e0b52ebd175fe9cc33c",
+  "prompts": {},
+  "sessions": {
+    "s_60d2023f06e0a0": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2a80d-df7d-731d-be26-65777555c4a2",
+        "model": "kimi-k31-pro"
+      },
+      "human_author": "ALIHAN DIKEL <alihan.dikel@turkcell.com.tr>"
+    }
+  }
+}

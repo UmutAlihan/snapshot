@@ -1,0 +1,46 @@
+docs/operate/configure-storage.md
+  s_60d2023f06e0a0::t_126b549471dee1 46-48,51-60,64-68,73,99
+  s_1ebe8519e0bd24::t_c5df52a800da31 49-50,61
+  s_bda55731d7781a::t_2467d60805500a 41,62-63,69-72,94-98
+charts/snapshot/README.md
+  s_60d2023f06e0a0::t_05578aad74ad68 13
+docs/get-started/installation.md
+  s_bda55731d7781a::t_422a988821bc13 58,60-64
+README.md
+  s_60d2023f06e0a0::t_a1d72c523585fd 103
+docs/reference/helm-values.md
+  s_bda55731d7781a::t_029d22ccb77287 69-70
+  s_60d2023f06e0a0::t_9e32c52fb7c9f6 71-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0adc6742d618934649f271117d0fb1282bf9c4e2",
+  "prompts": {},
+  "sessions": {
+    "s_1ebe8519e0bd24": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2a80f-dd75-731d-be26-6578091295d9",
+        "model": "kimi-k31-pro"
+      },
+      "human_author": null
+    },
+    "s_60d2023f06e0a0": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2a80d-df7d-731d-be26-65777555c4a2",
+        "model": "kimi-k31-pro"
+      },
+      "human_author": "ALIHAN DIKEL <alihan.dikel@turkcell.com.tr>"
+    },
+    "s_bda55731d7781a": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2a810-6758-731d-be26-657a372e681c",
+        "model": "kimi-k31-pro"
+      },
+      "human_author": null
+    }
+  }
+}
